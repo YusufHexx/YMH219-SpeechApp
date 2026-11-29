@@ -1,10 +1,10 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Yusuf\\Desktop\\VoiceAssistant\\SesliAsistan\\",
+  "WorkspaceRootPath": "C:\\Users\\HEX\\Desktop\\GitHub\\YMH219-SpeechApp\\SesliAsistan\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6D27DE55-6FF0-4482-82D7-63F2D5754136}|SesliAsistan\\SesliAsistan.csproj|c:\\users\\yusuf\\desktop\\voiceassistant\\sesliasistan\\sesliasistan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6D27DE55-6FF0-4482-82D7-63F2D5754136}|SesliAsistan\\SesliAsistan.csproj|solutionrelative:sesliasistan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{08DDE561-D61E-B493-C20E-7E768CA46535}|SesliAsistan\\SesliAsistan.csproj|c:\\users\\hex\\desktop\\github\\ymh219-speechapp\\sesliasistan\\sesliasistan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08DDE561-D61E-B493-C20E-7E768CA46535}|SesliAsistan\\SesliAsistan.csproj|solutionrelative:sesliasistan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,15 +14,19 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Yusuf\\Desktop\\VoiceAssistant\\SesliAsistan\\SesliAsistan\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\HEX\\Desktop\\GitHub\\YMH219-SpeechApp\\SesliAsistan\\SesliAsistan\\Program.cs",
               "RelativeDocumentMoniker": "SesliAsistan\\Program.cs",
-              "ToolTip": "C:\\Users\\Yusuf\\Desktop\\VoiceAssistant\\SesliAsistan\\SesliAsistan\\Program.cs",
+              "ToolTip": "C:\\Users\\HEX\\Desktop\\GitHub\\YMH219-SpeechApp\\SesliAsistan\\SesliAsistan\\Program.cs",
               "RelativeToolTip": "SesliAsistan\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
