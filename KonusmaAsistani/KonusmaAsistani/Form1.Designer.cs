@@ -29,23 +29,28 @@
         private void InitializeComponent()
         {
             grpMetinSes = new GroupBox();
-            lblMetin = new Label();
-            txtOkunacakMetin = new RichTextBox();
-            btnSeslendir = new Button();
-            btnDuraklat = new Button();
-            btnDurdur = new Button();
-            btnTemizle = new Button();
             lblSesDurumu = new Label();
+            btnTemizle = new Button();
+            btnDurdur = new Button();
+            btnDuraklat = new Button();
+            btnSeslendir = new Button();
+            txtOkunacakMetin = new RichTextBox();
+            lblMetin = new Label();
             grpKonusmaTani = new GroupBox();
+            lblMikrofonDurumu = new Label();
+            btnKonusmaTemizle = new Button();
+            btnDinlemeyiDurdur = new Button();
+            btnDinlemeyiBaslat = new Button();
+            txtTaninmisMetin = new RichTextBox();
             lblKonusma = new Label();
-            this.txtTaninmisMetin = new RichTextBox();
-            this.btnDinlemeyiBaslat = new Button();
-            this.btnDinlemeyiDurdur = new Button();
-            this.btnKonusmaTemizle = new Button();
-            this.lblMikrofonDurumu = new Label();
             lblGenelDurum = new Label();
+            trackBarHiz = new TrackBar();
+            lblHiz = new Label();
+            cmbSesler = new ComboBox();
+            btnKaydet = new Button();
             grpMetinSes.SuspendLayout();
             grpKonusmaTani.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)trackBarHiz).BeginInit();
             SuspendLayout();
             // 
             // grpMetinSes
@@ -64,49 +69,14 @@
             grpMetinSes.TabStop = false;
             grpMetinSes.Text = "Metni Sese Dönüştür";
             // 
-            // lblMetin
+            // lblSesDurumu
             // 
-            lblMetin.AutoSize = true;
-            lblMetin.Location = new Point(16, 31);
-            lblMetin.Name = "lblMetin";
-            lblMetin.Size = new Size(97, 15);
-            lblMetin.TabIndex = 0;
-            lblMetin.Text = "Okunacak Metin:";
-            // 
-            // txtOkunacakMetin
-            // 
-            txtOkunacakMetin.Location = new Point(17, 58);
-            txtOkunacakMetin.Name = "txtOkunacakMetin";
-            txtOkunacakMetin.Size = new Size(373, 107);
-            txtOkunacakMetin.TabIndex = 1;
-            txtOkunacakMetin.Text = "";
-            // 
-            // btnSeslendir
-            // 
-            btnSeslendir.Location = new Point(16, 171);
-            btnSeslendir.Name = "btnSeslendir";
-            btnSeslendir.Size = new Size(75, 23);
-            btnSeslendir.TabIndex = 2;
-            btnSeslendir.Text = "Başlat";
-            btnSeslendir.UseVisualStyleBackColor = true;
-            // 
-            // btnDuraklat
-            // 
-            btnDuraklat.Location = new Point(264, 171);
-            btnDuraklat.Name = "btnDuraklat";
-            btnDuraklat.Size = new Size(75, 23);
-            btnDuraklat.TabIndex = 3;
-            btnDuraklat.Text = "Duraklat";
-            btnDuraklat.UseVisualStyleBackColor = true;
-            // 
-            // btnDurdur
-            // 
-            btnDurdur.Location = new Point(17, 211);
-            btnDurdur.Name = "btnDurdur";
-            btnDurdur.Size = new Size(75, 23);
-            btnDurdur.TabIndex = 4;
-            btnDurdur.Text = "Durdur";
-            btnDurdur.UseVisualStyleBackColor = true;
+            lblSesDurumu.AutoSize = true;
+            lblSesDurumu.Location = new Point(27, 278);
+            lblSesDurumu.Name = "lblSesDurumu";
+            lblSesDurumu.Size = new Size(34, 15);
+            lblSesDurumu.TabIndex = 6;
+            lblSesDurumu.Text = "Hazır";
             // 
             // btnTemizle
             // 
@@ -117,22 +87,57 @@
             btnTemizle.Text = "Temizle";
             btnTemizle.UseVisualStyleBackColor = true;
             // 
-            // lblSesDurumu
+            // btnDurdur
             // 
-            lblSesDurumu.AutoSize = true;
-            lblSesDurumu.Location = new Point(27, 278);
-            lblSesDurumu.Name = "lblSesDurumu";
-            lblSesDurumu.Size = new Size(34, 15);
-            lblSesDurumu.TabIndex = 6;
-            lblSesDurumu.Text = "Hazır";
+            btnDurdur.Location = new Point(17, 211);
+            btnDurdur.Name = "btnDurdur";
+            btnDurdur.Size = new Size(75, 23);
+            btnDurdur.TabIndex = 4;
+            btnDurdur.Text = "Durdur";
+            btnDurdur.UseVisualStyleBackColor = true;
+            // 
+            // btnDuraklat
+            // 
+            btnDuraklat.Location = new Point(264, 171);
+            btnDuraklat.Name = "btnDuraklat";
+            btnDuraklat.Size = new Size(75, 23);
+            btnDuraklat.TabIndex = 3;
+            btnDuraklat.Text = "Duraklat";
+            btnDuraklat.UseVisualStyleBackColor = true;
+            // 
+            // btnSeslendir
+            // 
+            btnSeslendir.Location = new Point(16, 171);
+            btnSeslendir.Name = "btnSeslendir";
+            btnSeslendir.Size = new Size(75, 23);
+            btnSeslendir.TabIndex = 2;
+            btnSeslendir.Text = "Başlat";
+            btnSeslendir.UseVisualStyleBackColor = true;
+            // 
+            // txtOkunacakMetin
+            // 
+            txtOkunacakMetin.Location = new Point(17, 58);
+            txtOkunacakMetin.Name = "txtOkunacakMetin";
+            txtOkunacakMetin.Size = new Size(373, 107);
+            txtOkunacakMetin.TabIndex = 1;
+            txtOkunacakMetin.Text = "";
+            // 
+            // lblMetin
+            // 
+            lblMetin.AutoSize = true;
+            lblMetin.Location = new Point(16, 31);
+            lblMetin.Name = "lblMetin";
+            lblMetin.Size = new Size(97, 15);
+            lblMetin.TabIndex = 0;
+            lblMetin.Text = "Okunacak Metin:";
             // 
             // grpKonusmaTani
             // 
-            grpKonusmaTani.Controls.Add(this.lblMikrofonDurumu);
-            grpKonusmaTani.Controls.Add(this.btnKonusmaTemizle);
-            grpKonusmaTani.Controls.Add(this.btnDinlemeyiDurdur);
-            grpKonusmaTani.Controls.Add(this.btnDinlemeyiBaslat);
-            grpKonusmaTani.Controls.Add(this.txtTaninmisMetin);
+            grpKonusmaTani.Controls.Add(lblMikrofonDurumu);
+            grpKonusmaTani.Controls.Add(btnKonusmaTemizle);
+            grpKonusmaTani.Controls.Add(btnDinlemeyiDurdur);
+            grpKonusmaTani.Controls.Add(btnDinlemeyiBaslat);
+            grpKonusmaTani.Controls.Add(txtTaninmisMetin);
             grpKonusmaTani.Controls.Add(lblKonusma);
             grpKonusmaTani.Location = new Point(461, 39);
             grpKonusmaTani.Name = "grpKonusmaTani";
@@ -140,6 +145,50 @@
             grpKonusmaTani.TabIndex = 1;
             grpKonusmaTani.TabStop = false;
             grpKonusmaTani.Text = "Konuşmayı Sese Dönüştür";
+            // 
+            // lblMikrofonDurumu
+            // 
+            lblMikrofonDurumu.AutoSize = true;
+            lblMikrofonDurumu.Location = new Point(18, 245);
+            lblMikrofonDurumu.Name = "lblMikrofonDurumu";
+            lblMikrofonDurumu.Size = new Size(113, 15);
+            lblMikrofonDurumu.TabIndex = 5;
+            lblMikrofonDurumu.Text = "Mikrofon hazır değil";
+            // 
+            // btnKonusmaTemizle
+            // 
+            btnKonusmaTemizle.Location = new Point(9, 200);
+            btnKonusmaTemizle.Name = "btnKonusmaTemizle";
+            btnKonusmaTemizle.Size = new Size(86, 23);
+            btnKonusmaTemizle.TabIndex = 4;
+            btnKonusmaTemizle.Text = "Temizle";
+            btnKonusmaTemizle.UseVisualStyleBackColor = true;
+            // 
+            // btnDinlemeyiDurdur
+            // 
+            btnDinlemeyiDurdur.Location = new Point(176, 150);
+            btnDinlemeyiDurdur.Name = "btnDinlemeyiDurdur";
+            btnDinlemeyiDurdur.Size = new Size(120, 23);
+            btnDinlemeyiDurdur.TabIndex = 3;
+            btnDinlemeyiDurdur.Text = "Dinlemeyi Durdur";
+            btnDinlemeyiDurdur.UseVisualStyleBackColor = true;
+            // 
+            // btnDinlemeyiBaslat
+            // 
+            btnDinlemeyiBaslat.Location = new Point(9, 150);
+            btnDinlemeyiBaslat.Name = "btnDinlemeyiBaslat";
+            btnDinlemeyiBaslat.Size = new Size(123, 23);
+            btnDinlemeyiBaslat.TabIndex = 2;
+            btnDinlemeyiBaslat.Text = "Dinlemeyi Başlat";
+            btnDinlemeyiBaslat.UseVisualStyleBackColor = true;
+            // 
+            // txtTaninmisMetin
+            // 
+            txtTaninmisMetin.Location = new Point(8, 48);
+            txtTaninmisMetin.Name = "txtTaninmisMetin";
+            txtTaninmisMetin.Size = new Size(298, 87);
+            txtTaninmisMetin.TabIndex = 1;
+            txtTaninmisMetin.Text = "";
             // 
             // lblKonusma
             // 
@@ -150,50 +199,6 @@
             lblKonusma.TabIndex = 0;
             lblKonusma.Text = "Tanınan Konuşma:";
             // 
-            // txtTaninmisMetin
-            // 
-            this.txtTaninmisMetin.Location = new Point(8, 48);
-            this.txtTaninmisMetin.Name = "txtTaninmisMetin";
-            this.txtTaninmisMetin.Size = new Size(298, 87);
-            this.txtTaninmisMetin.TabIndex = 1;
-            this.txtTaninmisMetin.Text = "";
-            // 
-            // btnDinlemeyiBaslat
-            // 
-            this.btnDinlemeyiBaslat.Location = new Point(9, 150);
-            this.btnDinlemeyiBaslat.Name = "btnDinlemeyiBaslat";
-            this.btnDinlemeyiBaslat.Size = new Size(123, 23);
-            this.btnDinlemeyiBaslat.TabIndex = 2;
-            this.btnDinlemeyiBaslat.Text = "Dinlemeyi Başlat";
-            this.btnDinlemeyiBaslat.UseVisualStyleBackColor = true;
-            // 
-            // btnDinlemeyiDurdur
-            // 
-            this.btnDinlemeyiDurdur.Location = new Point(176, 150);
-            this.btnDinlemeyiDurdur.Name = "btnDinlemeyiDurdur";
-            this.btnDinlemeyiDurdur.Size = new Size(120, 23);
-            this.btnDinlemeyiDurdur.TabIndex = 3;
-            this.btnDinlemeyiDurdur.Text = "Dinlemeyi Durdur";
-            this.btnDinlemeyiDurdur.UseVisualStyleBackColor = true;
-            // 
-            // btnKonusmaTemizle
-            // 
-            this.btnKonusmaTemizle.Location = new Point(9, 200);
-            this.btnKonusmaTemizle.Name = "btnKonusmaTemizle";
-            this.btnKonusmaTemizle.Size = new Size(86, 23);
-            this.btnKonusmaTemizle.TabIndex = 4;
-            this.btnKonusmaTemizle.Text = "Temizle";
-            this.btnKonusmaTemizle.UseVisualStyleBackColor = true;
-            // 
-            // lblMikrofonDurumu
-            // 
-            this.lblMikrofonDurumu.AutoSize = true;
-            this.lblMikrofonDurumu.Location = new Point(18, 245);
-            this.lblMikrofonDurumu.Name = "lblMikrofonDurumu";
-            this.lblMikrofonDurumu.Size = new Size(113, 15);
-            this.lblMikrofonDurumu.TabIndex = 5;
-            this.lblMikrofonDurumu.Text = "Mikrofon hazır değil";
-            // 
             // lblGenelDurum
             // 
             lblGenelDurum.AutoSize = true;
@@ -203,11 +208,50 @@
             lblGenelDurum.TabIndex = 2;
             lblGenelDurum.Text = "Uygulama hazır.";
             // 
+            // trackBarHiz
+            // 
+            trackBarHiz.Location = new Point(91, 400);
+            trackBarHiz.Minimum = -10;
+            trackBarHiz.Name = "trackBarHiz";
+            trackBarHiz.Size = new Size(104, 45);
+            trackBarHiz.TabIndex = 3;
+            // 
+            // lblHiz
+            // 
+            lblHiz.AutoSize = true;
+            lblHiz.Location = new Point(41, 406);
+            lblHiz.Name = "lblHiz";
+            lblHiz.Size = new Size(36, 15);
+            lblHiz.TabIndex = 4;
+            lblHiz.Text = "Hız: 0";
+            // 
+            // cmbSesler
+            // 
+            cmbSesler.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbSesler.FormattingEnabled = true;
+            cmbSesler.Location = new Point(386, 406);
+            cmbSesler.Name = "cmbSesler";
+            cmbSesler.Size = new Size(121, 23);
+            cmbSesler.TabIndex = 5;
+            // 
+            // btnKaydet
+            // 
+            btnKaydet.Location = new Point(544, 406);
+            btnKaydet.Name = "btnKaydet";
+            btnKaydet.Size = new Size(75, 23);
+            btnKaydet.TabIndex = 6;
+            btnKaydet.Text = "Kaydet (.txt)";
+            btnKaydet.UseVisualStyleBackColor = true;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(btnKaydet);
+            Controls.Add(cmbSesler);
+            Controls.Add(lblHiz);
+            Controls.Add(trackBarHiz);
             Controls.Add(lblGenelDurum);
             Controls.Add(grpKonusmaTani);
             Controls.Add(grpMetinSes);
@@ -218,6 +262,7 @@
             grpMetinSes.PerformLayout();
             grpKonusmaTani.ResumeLayout(false);
             grpKonusmaTani.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)trackBarHiz).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -240,5 +285,9 @@
         private Button btnDinlemeyiDurdur;
         private Button btnKonusmaTemizle;
         private Label lblMikrofonDurumu;
+        private TrackBar trackBarHiz;
+        private Label lblHiz;
+        private ComboBox cmbSesler;
+        private Button btnKaydet;
     }
 }

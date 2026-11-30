@@ -9,6 +9,8 @@ namespace KonusmaAsistani
     internal class SeslendirmeYoneticisi
     {
         private SpeechSynthesizer sesMotoru;
+        public bool DuraklatildiMi => sesMotoru.State == SynthesizerState.Paused;
+        public event Action SeslendirmeBitti;
 
         public SeslendirmeYoneticisi()
         {
@@ -16,13 +18,21 @@ namespace KonusmaAsistani
 
             sesMotoru.Rate = 0;
             sesMotoru.Volume = 100;
+
+            //Okuma bitince  durum etiketini güncellemek için action ekledik
+            sesMotoru.SpeakCompleted += (s, e) =>
+            {
+                if (!e.Cancelled) SeslendirmeBitti?.Invoke();
+            };
         }
 
         //Metni seslendir
         public void Seslendir(string metin)
         {
-            if (string.IsNullOrWhiteSpace(metin)) throw new ArgumentException("Lütfen okunacak bir metin girin.");
+            if (string.IsNullOrWhiteSpace(metin))
+                throw new ArgumentException("Lütfen okunacak bir metin girin.");
 
+            if (DuraklatildiMi) sesMotoru.Resume();   // duraklıysa önce devam ettirsin 
             sesMotoru.SpeakAsyncCancelAll();
             sesMotoru.SpeakAsync(metin);
         }

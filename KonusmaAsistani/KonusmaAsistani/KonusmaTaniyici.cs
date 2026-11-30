@@ -8,6 +8,7 @@ namespace KonusmaAsistani
     internal class KonusmaTaniyici
     {
         private SpeechRecognitionEngine taniyici;
+        public bool Dinliyor { get; private set; }
 
         //Tanıdığı metni forma iletme
         public event Action<string> MetinTanitildi;
@@ -38,12 +39,17 @@ namespace KonusmaAsistani
 
         public void DinlemeyiBaslat()
         {
+            if (Dinliyor) return;
             taniyici.RecognizeAsync(RecognizeMode.Multiple);
+            Dinliyor = true;
         }
+
 
         public void DinlemeyiDurdur()
         {
+            if (!Dinliyor) return;
             taniyici.RecognizeAsyncStop();
+            Dinliyor = false;
         }
 
         //Arka planı temizleme

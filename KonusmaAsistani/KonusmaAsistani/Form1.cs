@@ -20,7 +20,18 @@ namespace KonusmaAsistani
             btnDinlemeyiDurdur.Click += btnDinlemeyiDurdur_Click;
             btnKonusmaTemizle.Click += btnKonusmaTemizle_Click;
 
-            
+
+            seslendirme.SeslendirmeBitti += () =>
+            {
+                if (IsDisposed || !IsHandleCreated) return;
+                BeginInvoke(new Action(() =>
+                {
+                    lblSesDurumu.Text = "Hazır";
+                    btnDuraklat.Text = "Duraklat";
+                    lblGenelDurum.Text = "Seslendirme tamamlandı.";
+                }));
+            };
+
             this.FormClosing += Form1_FormClosing;
         }
 
@@ -45,15 +56,19 @@ namespace KonusmaAsistani
 
         private void btnDuraklat_Click(object sender, EventArgs e)
         {
-            seslendirme.Duraklat();
-
-            if (lblSesDurumu.Text == "Seslendiriliyor...")
+            if (seslendirme.DuraklatildiMi)
             {
+                seslendirme.DevamEt();
+                btnDuraklat.Text = "Duraklat";
+                lblSesDurumu.Text = "Seslendiriliyor...";
+            }
+            else
+            {
+                seslendirme.Duraklat();
+                btnDuraklat.Text = "Devam Et";
                 lblSesDurumu.Text = "Duraklatıldı.";
-                lblGenelDurum.Text = "Seslendirme duraklatıldı.";
             }
         }
-
         private void btnDurdur_Click(object sender, EventArgs e)
         {
             seslendirme.Durdur();
