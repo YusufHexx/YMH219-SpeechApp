@@ -62,7 +62,7 @@ Sınıflar arası iletişim olaylarla (`event`) sağlanır. Tanıma sonucu ve ok
 2. **Konuşmayı metne dönüştürmek için:** Sağdaki **Dinlemeyi Başlat** butonuna basıp konuşun. Tanınan metin zaman damgasıyla listelenir. **Kaydet (.txt)** ile dosyaya yazdırabilirsiniz.
 
 ## Ekran Görüntüleri
-
+NOT: Sesi metne dönüştürme de çalışıyordu fakat evdeki bilgisayarımda mikrofon olmadığından ekran görüntüsünü alamadım. Bu yüzden sesi metne dönüştürme ekran görüntüsü ve txt kaydetme ekran görüntüsü yok.
 | Ana ekran | Metni sese dönüştürme |
 |---|---|
 | ![Ana ekran](screenshots/ana-ekran.png) | ![Text-to-Speech](screenshots/tts.png) |![Text-to-Speech2](screenshots/tts2.png) |
