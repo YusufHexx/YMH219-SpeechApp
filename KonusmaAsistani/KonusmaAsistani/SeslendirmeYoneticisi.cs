@@ -26,6 +26,24 @@ namespace KonusmaAsistani
             };
         }
 
+        // Ses hızı, +10 -10
+        public int Hiz
+        {
+            get { return sesMotoru.Rate; }
+            set { sesMotoru.Rate = Math.Max(-10, Math.Min(10, value)); }
+        }
+
+        //Ses seçimi için liste
+        public List<string> SesleriGetir()
+        {
+            return sesMotoru.GetInstalledVoices().Where(v => v.Enabled).Select(v => v.VoiceInfo.Name).ToList();
+        }
+
+        public void SesSec(string ad)
+        {
+            sesMotoru.SelectVoice(ad);
+        }
+
         //Metni seslendir
         public void Seslendir(string metin)
         {
@@ -58,6 +76,7 @@ namespace KonusmaAsistani
         // Seslendirmeyi durdur
         public void Durdur()
         {
+            if (DuraklatildiMi) sesMotoru.Resume();
             sesMotoru.SpeakAsyncCancelAll();
         }
 
