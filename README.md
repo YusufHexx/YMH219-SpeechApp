@@ -9,9 +9,10 @@ Windows Forms uygulamasıdır. Uygulama iki yönlü çalışır:
 
 ## Kullanılan Teknolojiler
 
+- Windows.Media.SpeechRecognition (Windows yerleşik API)
 - C# / .NET (Windows Forms)
 - Visual Studio
-- NuGet paketi: `System.Speech`
+- NuGet paketi: `System.Speech (yalnızca TTS için)`
 
 ## Temel Özellikler
 
@@ -63,9 +64,13 @@ Sınıflar arası iletişim olaylarla (`event`) sağlanır. Tanıma sonucu ve ok
 
 ## Ekran Görüntüleri
 NOT: Sesi metne dönüştürme de çalışıyordu fakat evdeki bilgisayarımda mikrofon olmadığından ekran görüntüsünü alamadım. Bu yüzden sesi metne dönüştürme ekran görüntüsü ve txt kaydetme ekran görüntüsü yok.
-| Ana ekran | Metni sese dönüştürme |
+| Ana ekran | Metni sese dönüştürme | Seslendirme için ses seçme |
 |---|---|
-| ![Ana ekran](screenshots/ana-ekran.png) | ![Text-to-Speech](screenshots/tts.png) |![Text-to-Speech2](screenshots/tts2.png) |
+| ![Ana ekran](screenshots/ana-ekran.png) | ![Text-to-Speech](screenshots/tts.png) |![Text-to-Speech2](screenshots/tts2.png) |[Text-to-Speech3](screenshots/ekran-sessecenek.png) |
+
+| Konuşmayı metne dönüştürme | Metni dosyaya kaydetme |
+|---|---|
+| ![Speech-to-Text](screenshots/ekran3-stt.png) | ![Kaydet](screenshots/ekran4-kaydet.png) | ![Kaydet2](screenshots/ekran4-kaydet2.png) |
 
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
@@ -75,6 +80,7 @@ NOT: Sesi metne dönüştürme de çalışıyordu fakat evdeki bilgisayarımda m
 - Türkçe ses yüklü değilse ses listesinde yalnızca sistemde bulunan sesler görünür.
 - Hız ayarı bir sonraki seslendirmede geçerli olur, o an okunan metni etkilemez.
 - Tanıma kalitesi mikrofona ve ortam gürültüsüne bağlıdır.
+- Konuşma tanıma internet bağlantısı ve 'Çevrimiçi konuşma tanıma' ayarının açık olmasını gerektirir.
 - Geliştirme fikirleri: ses seviyesi ayarı, tanınan metni otomatik kaydetme, farklı dil seçimi.
 
 ## Öğrenci Bilgileri
