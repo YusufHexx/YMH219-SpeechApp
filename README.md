@@ -64,9 +64,10 @@ Sınıflar arası iletişim olaylarla (`event`) sağlanır. Tanıma sonucu ve ok
 
 ## Ekran Görüntüleri
 NOT: Sesi metne dönüştürme de çalışıyordu fakat evdeki bilgisayarımda mikrofon olmadığından ekran görüntüsünü alamadım. Bu yüzden sesi metne dönüştürme ekran görüntüsü ve txt kaydetme ekran görüntüsü yok.
+
 | Ana ekran | Metni sese dönüştürme | Seslendirme için ses seçme |
 |---|---|
-| ![Ana ekran](screenshots/ana-ekran.png) | ![Text-to-Speech](screenshots/tts.png) |![Text-to-Speech2](screenshots/tts2.png) |[Text-to-Speech3](screenshots/ekran-sessecenek.png) |
+| ![Ana ekran](screenshots/ana-ekran.png) | ![Text-to-Speech](screenshots/tts.png) | ![Text-to-Speech2](screenshots/tts2.png) | ![Text-to-Speech3](screenshots/ekran-sessecenek.png) |
 
 | Konuşmayı metne dönüştürme | Metni dosyaya kaydetme |
 |---|---|
